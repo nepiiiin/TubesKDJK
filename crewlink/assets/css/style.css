@@ -3,592 +3,576 @@
 ========================= */
 
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 :root {
-    --primary: #8b5cf6;
-    --lavender: #c4b5fd;
-    --text: #f5f3ff;
-    --muted: #b9a8d5;
-    --glass: rgba(255,255,255,.08);
-    --border: rgba(255,255,255,.16);
+  --primary: #8b5cf6;
+  --lavender: #c4b5fd;
+  --text: #f5f3ff;
+  --muted: #b9a8d5;
+  --glass: rgba(255, 255, 255, 0.08);
+  --border: rgba(255, 255, 255, 0.16);
 }
 
 [hidden] {
-    display: none !important;
+  display: none !important;
 }
 
 body {
-    min-height: 100vh;
-    font-family: "Segoe UI", Arial, sans-serif;
-    color: var(--text);
+  min-height: 100vh;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--text);
 
-    background:
-        radial-gradient(
-            circle at 8% 8%,
-            #7042ac,
-            transparent 45%
-        ),
-        radial-gradient(
-            circle at 95% 95%,
-            #6334a5,
-            transparent 45%
-        ),
-        linear-gradient(
-            135deg,
-            #160d2e,
-            #2e1065
-        );
+  background:
+    radial-gradient(circle at 8% 8%, #7042ac, transparent 45%),
+    radial-gradient(circle at 95% 95%, #6334a5, transparent 45%),
+    linear-gradient(135deg, #160d2e, #2e1065);
 
-    background-attachment: fixed;
+  background-attachment: fixed;
 }
 
 .app {
-    max-width: 1440px;
-    margin: auto;
-    padding: 28px;
+  max-width: 1440px;
+  margin: auto;
+  padding: 28px;
 }
 
 /* GLASSMORPHISM */
 
 .glass {
-    background: var(--glass);
-    border: 1px solid var(--border);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    border-radius: 24px;
-    box-shadow: 0 12px 40px rgba(0,0,0,.2);
+  background: var(--glass);
+  border: 1px solid var(--border);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 24px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
 }
 
 /* HEADER */
 
 .header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 24px;
 }
 
 .brand h1 {
-    font-size: 38px;
-    letter-spacing: -2px;
+  font-size: 38px;
+  letter-spacing: -2px;
 }
 
 .brand h1 span {
-    color: var(--lavender);
+  color: var(--lavender);
 }
 
 .brand p,
 .chat-header p {
-    color: var(--muted);
-    font-size: 12px;
+  color: var(--muted);
+  font-size: 12px;
 }
 
 .connection-badge {
-    padding: 10px 15px;
-    background: var(--glass);
-    border: 1px solid var(--border);
-    border-radius: 30px;
-    font-size: 12px;
-    color: #86efac;
+  padding: 10px 15px;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 30px;
+  font-size: 12px;
+  color: #86efac;
 }
 
 /* MAIN WORKSPACE */
 
 .workspace {
-    display: grid;
-    grid-template-columns: 280px minmax(0,1fr);
-    gap: 20px;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 20px;
 }
 
 .sidebar {
-    padding: 22px;
+  padding: 22px;
 }
 
 .sidebar h3 {
-    font-size: 14px;
-    margin-bottom: 12px;
+  font-size: 14px;
+  margin-bottom: 12px;
 }
 
 .section-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .section-heading h3 {
-    margin: 0;
+  margin: 0;
 }
 
 hr {
-    border: 0;
-    border-top: 1px solid var(--border);
-    margin: 22px 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 22px 0;
 }
 
 /* MY PROFILE */
 
 .profile-card {
-    text-align: center;
-    padding: 24px 0;
+  text-align: center;
+  padding: 24px 0;
 }
 
 .avatar {
-    width: 38px;
-    height: 38px;
+  width: 38px;
+  height: 38px;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-    background: rgba(139,92,246,.3);
-    border: 1px solid rgba(196,181,253,.4);
-    border-radius: 12px;
+  background: rgba(139, 92, 246, 0.3);
+  border: 1px solid rgba(196, 181, 253, 0.4);
+  border-radius: 12px;
 
-    font-weight: 700;
-    flex-shrink: 0;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 .avatar.large {
-    width: 74px;
-    height: 74px;
-    font-size: 30px;
-    border-radius: 50%;
-    margin: 0 auto 13px;
+  width: 74px;
+  height: 74px;
+  font-size: 30px;
+  border-radius: 50%;
+  margin: 0 auto 13px;
 }
 
 .profile-card h2 {
-    font-size: 19px;
-    overflow-wrap: anywhere;
+  font-size: 19px;
+  overflow-wrap: anywhere;
 }
 
 .profile-card p {
-    margin-top: 5px;
-    color: var(--lavender);
-    font-size: 13px;
+  margin-top: 5px;
+  color: var(--lavender);
+  font-size: 13px;
 }
 
 .address-box {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
 
-    background: rgba(255,255,255,.06);
-    border: 1px solid var(--border);
-    border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 
-    padding: 8px;
-    font-size: 11px;
+  padding: 8px;
+  font-size: 11px;
 }
 
 #profileAddress {
-    overflow-wrap: anywhere;
+  overflow-wrap: anywhere;
 }
 
 /* FORM */
 
 label {
-    display: block;
-    color: var(--lavender);
-    font-size: 12px;
-    margin-bottom: 7px;
+  display: block;
+  color: var(--lavender);
+  font-size: 12px;
+  margin-bottom: 7px;
 }
 
 input,
 select {
-    width: 100%;
-    padding: 12px;
-    margin-bottom: 12px;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
 
-    background: rgba(255,255,255,.07);
-    border: 1px solid var(--border);
-    border-radius: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid var(--border);
+  border-radius: 10px;
 
-    color: var(--text);
-    font: inherit;
-    font-size: 13px;
-    outline: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  outline: none;
 }
 
 input:focus,
 select:focus {
-    border-color: var(--lavender);
+  border-color: var(--lavender);
 }
 
 input::placeholder {
-    color: var(--muted);
+  color: var(--muted);
 }
 
 select option {
-    background: #2e1065;
-    color: white;
+  background: #2e1065;
+  color: white;
 }
 
 /* BUTTONS */
 
 button {
-    color: white;
+  color: white;
 
-    background: linear-gradient(
-        135deg,
-        #a78bfa,
-        #7c3aed
-    );
+  background: linear-gradient(135deg, #a78bfa, #7c3aed);
 
-    border: 0;
-    border-radius: 10px;
-    padding: 12px 15px;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 15px;
 
-    font: inherit;
-    font-size: 12px;
-    font-weight: 600;
-    cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
 }
 
 button:hover {
-    filter: brightness(1.15);
+  filter: brightness(1.15);
 }
 
 button:disabled {
-    opacity: .5;
-    cursor: not-allowed;
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
 .icon-btn {
-    background: rgba(255,255,255,.08);
-    border: 1px solid var(--border);
-    padding: 6px 9px;
-    font-size: 11px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid var(--border);
+  padding: 6px 9px;
+  font-size: 11px;
 }
 
 .full-btn {
-    width: 100%;
+  width: 100%;
 }
 
 /* REGISTERED CREW */
 
 .count {
-    border-radius: 20px;
-    padding: 4px 9px;
-    background: rgba(139,92,246,.3);
-    font-size: 11px;
+  border-radius: 20px;
+  padding: 4px 9px;
+  background: rgba(139, 92, 246, 0.3);
+  font-size: 11px;
 }
 
 #peerList {
-    margin-top: 15px;
+  margin-top: 15px;
 }
 
 .peer-item {
-    display: flex;
-    align-items: center;
-    gap: 9px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
 
-    padding: 9px;
-    margin-bottom: 8px;
+  padding: 9px;
+  margin-bottom: 8px;
 
-    background: rgba(255,255,255,.04);
-    border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
 }
 
 .peer-info {
-    flex: 1;
-    min-width: 0;
-    overflow-wrap: anywhere;
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .peer-info strong {
-    font-size: 13px;
+  font-size: 13px;
 }
 
 .peer-info small {
-    display: block;
-    font-size: 11px;
-    color: var(--muted);
-    margin-top: 3px;
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 3px;
 }
 
 /* GROUP CHAT */
 
 .chat {
-    display: flex;
-    flex-direction: column;
-    padding: 24px;
-    min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  min-width: 0;
 }
 
 .chat-header {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    border-bottom: 1px solid var(--border);
-    padding-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 18px;
 }
 
 .chat-header h2 {
-    font-size: 20px;
-    margin-bottom: 4px;
+  font-size: 20px;
+  margin-bottom: 4px;
 }
 
 .group-avatar {
-    width: 48px;
-    height: 48px;
+  width: 48px;
+  height: 48px;
 
-    display: grid;
-    place-items: center;
+  display: grid;
+  place-items: center;
 
-    background: rgba(139,92,246,.4);
-    border-radius: 15px;
-    font-size: 21px;
-    font-weight: bold;
+  background: rgba(139, 92, 246, 0.4);
+  border-radius: 15px;
+  font-size: 21px;
+  font-weight: bold;
 }
 
 .messages {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 
-    height: 440px;
-    flex: 1 0 440px;
+  height: 440px;
+  flex: 1 0 440px;
 
-    padding: 22px 3px;
-    overflow-y: auto;
-    scrollbar-width: thin;
-    scrollbar-color: #a78bfa66 transparent;
+  padding: 22px 3px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #a78bfa66 transparent;
 }
 
 .message {
-    max-width: 82%;
-    align-self: flex-start;
+  max-width: 82%;
+  align-self: flex-start;
 }
 
 .message.own {
-    align-self: flex-end;
+  align-self: flex-end;
 }
 
 .message-meta {
-    font-size: 11px;
-    color: var(--muted);
-    margin-bottom: 6px;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 6px;
 }
 
 .own .message-meta {
-    text-align: right;
+  text-align: right;
 }
 
 .bubble {
-    padding: 12px 16px;
-    background: rgba(255,255,255,.1);
-    border: 1px solid var(--border);
-    border-radius: 4px 16px 16px 16px;
-    line-height: 1.5;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border);
+  border-radius: 4px 16px 16px 16px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .own .bubble {
-    background: rgba(139,92,246,.55);
-    border-radius: 16px 4px 16px 16px;
+  background: rgba(139, 92, 246, 0.55);
+  border-radius: 16px 4px 16px 16px;
 }
 
 /* MESSAGE TYPES */
 
 .message.urgent .bubble {
-    background: rgba(248,113,113,.15);
-    border-color: #f87171;
+  background: rgba(248, 113, 113, 0.15);
+  border-color: #f87171;
 }
 
 .message.announcement .bubble {
-    background: rgba(196,181,253,.18);
-    border-color: var(--lavender);
+  background: rgba(196, 181, 253, 0.18);
+  border-color: var(--lavender);
 }
 
 .type-label {
-    display: block;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 1px;
-    margin-bottom: 6px;
-    color: var(--lavender);
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+  color: var(--lavender);
 }
 
 .urgent .type-label {
-    color: #fca5a5;
+  color: #fca5a5;
 }
 
 .empty-state {
-    margin: auto;
-    text-align: center;
-    color: var(--muted);
-    font-size: 13px;
+  margin: auto;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
 }
 
 /* QUICK MESSAGES */
 
 .quick-section {
-    padding-top: 12px;
-    border-top: 1px solid var(--border);
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
 }
 
 .quick-messages {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin-bottom: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
 }
 
 .quick-messages button {
-    background: rgba(196,181,253,.1);
-    border: 1px solid var(--border);
-    border-radius: 25px;
-    padding: 8px 12px;
-    font-size: 11px;
+  background: rgba(196, 181, 253, 0.1);
+  border: 1px solid var(--border);
+  border-radius: 25px;
+  padding: 8px 12px;
+  font-size: 11px;
 }
 
 /* COMPOSER */
 
 .composer {
-    display: flex;
-    align-items: center;
-    gap: 9px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
 }
 
 .composer input {
-    flex: 1;
-    min-width: 0;
-    margin: 0;
+  flex: 1;
+  min-width: 0;
+  margin: 0;
 }
 
 .composer select {
-    width: 135px;
-    margin: 0;
+  width: 135px;
+  margin: 0;
 }
 
 .composer button {
-    white-space: nowrap;
+  white-space: nowrap;
 }
 
 /* WELCOME CREW MODAL */
 
 .modal-overlay {
-    position: fixed;
-    inset: 0;
+  position: fixed;
+  inset: 0;
 
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 
-    background: rgba(12,5,25,.7);
-    backdrop-filter: blur(12px);
+  background: rgba(12, 5, 25, 0.7);
+  backdrop-filter: blur(12px);
 
-    padding: 20px;
-    z-index: 100;
-    overflow-y: auto;
+  padding: 20px;
+  z-index: 100;
+  overflow-y: auto;
 }
 
 .modal {
-    width: 100%;
-    max-width: 400px;
-    padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
 
-    background: rgba(65,32,112,.85);
-    max-height: 90vh;
-    overflow-y: auto;
+  background: rgba(65, 32, 112, 0.85);
+  max-height: 90vh;
+  overflow-y: auto;
 }
 
 .modal-brand {
-    color: var(--lavender);
-    font-size: 28px;
-    font-weight: 800;
-    text-align: center;
-    margin-bottom: 18px;
+  color: var(--lavender);
+  font-size: 28px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 18px;
 }
 
 .modal h2 {
-    text-align: center;
-    margin-bottom: 10px;
+  text-align: center;
+  margin-bottom: 10px;
 }
 
 .modal-description {
-    text-align: center;
-    font-size: 13px;
-    color: var(--muted);
-    line-height: 1.5;
-    margin-bottom: 25px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-bottom: 25px;
 }
 
 .hint {
-    color: var(--muted);
-    font-size: 11px;
-    line-height: 1.5;
-    margin-bottom: 15px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+  margin-bottom: 15px;
 }
 
 .error-text {
-    color: #fca5a5;
-    font-size: 12px;
-    margin-bottom: 10px;
+  color: #fca5a5;
+  font-size: 12px;
+  margin-bottom: 10px;
 }
 
 .cancel-btn {
-    width: 100%;
-    margin-top: 10px;
-    background: transparent;
-    border: 1px solid var(--border);
+  width: 100%;
+  margin-top: 10px;
+  background: transparent;
+  border: 1px solid var(--border);
 }
 
 /* FOOTER */
 
 footer {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
 
-    gap: 10px;
-    margin-top: 20px;
+  gap: 10px;
+  margin-top: 20px;
 
-    font-size: 12px;
-    color: var(--muted);
+  font-size: 12px;
+  color: var(--muted);
 }
 
 /* RESPONSIVE */
 
 @media (max-width: 760px) {
-    .app {
-        padding: 15px;
-    }
+  .app {
+    padding: 15px;
+  }
 
-    .workspace {
-        grid-template-columns: 1fr;
-    }
+  .workspace {
+    grid-template-columns: 1fr;
+  }
 
-    .header {
-        flex-wrap: wrap;
-    }
+  .header {
+    flex-wrap: wrap;
+  }
 
-    .chat {
-        padding: 16px;
-    }
+  .chat {
+    padding: 16px;
+  }
 
-    .messages {
-        height: 350px;
-        flex-basis: 350px;
-    }
+  .messages {
+    height: 350px;
+    flex-basis: 350px;
+  }
 
-    .message {
-        max-width: 95%;
-    }
+  .message {
+    max-width: 95%;
+  }
 
-    .composer {
-        flex-wrap: wrap;
-    }
+  .composer {
+    flex-wrap: wrap;
+  }
 
-    .brand h1 {
-        font-size: 30px;
-    }
+  .brand h1 {
+    font-size: 30px;
+  }
 }
